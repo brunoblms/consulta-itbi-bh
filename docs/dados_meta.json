@@ -1,6 +1,6 @@
 {
-  "gerado_em": "2026-11-30T17:47:51.776467",
-  "total_registros": 516735,
+  "gerado_em": "2026-12-07T17:53:53.183117",
+  "total_registros": 519098,
   "meses_incluidos": {
     "2026-08": 2582,
     "2026-07": 2980,
@@ -30,9 +30,10 @@
     "2024-07": 2306,
     "2008-01_a_2024-05_consolidado": 450590,
     "2026-09": 2295,
-    "2024-06": 1916
+    "2024-06": 1916,
+    "2026-10": 2363
   },
-  "data_mais_recente": "30/09/2026",
+  "data_mais_recente": "31/10/2026",
   "data_mais_antiga": "02/01/2008",
   "observacao": "Atualizado por etl_atualizar_dados.py (incremental) com limite de 5 anos."
 }
